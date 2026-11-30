@@ -9,7 +9,7 @@ Works out how many months of expenses you could cover, and how long it takes to 
 1. Reads your monthly expenses from `data/expenses.csv`.
 2. Adds them up and divides your current savings by the total to get your **runway in months**.
 3. Shows what a 3-month and 6-month fund would need to be.
-4. Prints a month-by-month savings plan to close the gap.
+4. Shows how much is left to save for each fund and, at your monthly contribution, about how many months it will take.
 
 ## The finding
 
